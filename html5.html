@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperPrint Soluciones S.A.S - Impresión y Publicidad en Bogotá</title>
+    <meta name="description" content="Agencia de publicidad e impresión en Bogotá. Impresión digital, gran formato, pendones, vallas, tarjetas y más. Calificación: 4.2 ⭐. Kr 24 #17-70 sur, barrio Antonio Nariño.">
+    <meta name="keywords" content="publicidad e impresión en Bogotá, impresión digital, gran formato, pendones, vallas, tarjetas de presentación, volantes, branding, agencia publicidad">
+    <meta name="author" content="SuperPrint Soluciones S.A.S">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'superprint-blue': '#1e3a8a',
+                        'superprint-red': '#dc2626',
+                        'superprint-black': '#111827',
+                        'superprint-white': '#ffffff',
+                        'superprint-gray': '#f3f4f6'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'heading': ['Montserrat', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body class="font-sans text-gray-800 bg-white dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Header y Navegación -->
+    <header class="sticky top-0 z-50 bg-white dark:bg-gray-900 shadow-md border-b dark:border-gray-800 transition-colors duration-300">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 mb-4 md:mb-0">
+                    <img src="images/logo.png" alt="SuperPrint Logo" class="w-14 h-14 object-contain">
+                    <div>
+                        <h1 class="font-heading font-bold text-2xl text-superprint-blue dark:text-blue-400">SuperPrint<span class="text-superprint-red">Soluciones</span></h1>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">S.A.S</p>
+                    </div>
+                </div>
+                
+                <!-- Información de contacto y Dark Mode Toggle -->
+                <div class="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-6 text-sm">
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-clock text-superprint-red"></i>
+                        <span>Martes a Dom: 8:00 a.m.</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i class="fas fa-phone text-superprint-red"></i>
+                        <a href="tel:3173396321" class="font-semibold hover:text-superprint-blue transition">317 339 6321</a>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <span class="font-semibold"><i class="fas fa-star text-yellow-500"></i> 4.2 (18 reseñas)</span>
+                        <!-- Botón Dark Mode -->
+                        <button id="theme-toggle" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 hover:ring-2 ring-superprint-red transition-all">
+                            <i id="theme-toggle-dark-icon" class="fas fa-moon hidden"></i>
+                            <i id="theme-toggle-light-icon" class="fas fa-sun"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-r from-superprint-blue to-superprint-black text-white py-16 md:py-24">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h2 class="font-heading font-bold text-4xl md:text-5xl mb-6 leading-tight">
+                    SuperPrint Soluciones – Impresión y Publicidad que impulsa tu marca
+                </h2>
+                <p class="text-xl mb-10 text-gray-200">
+                    Soluciones profesionales de impresión y publicidad en Bogotá. Calidad, rapidez y atención personalizada para tu negocio.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+                    <a href="#contacto" class="bg-superprint-red hover:bg-red-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 shadow-lg text-center">
+                        <i class="fas fa-calculator mr-2"></i>Cotiza ahora
+                    </a>
+                    <a href="https://wa.me/573173396321" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105 shadow-lg text-center">
+                        <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="py-16 bg-superprint-gray dark:bg-gray-800 transition-colors">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-superprint-blue dark:text-blue-400 mb-4">Sobre Nosotros</h2>
+                <div class="w-24 h-1 bg-superprint-red mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+                    Con años de experiencia en el sector de impresión y publicidad, nos especializamos en ofrecer soluciones creativas y de alta calidad para impulsar la imagen de tu empresa.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg text-center transition-colors">
+                    <div class="w-16 h-16 bg-superprint-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-award text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-4">Experiencia</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Más de 10 años en el mercado de impresión y publicidad, conociendo las necesidades de nuestros clientes.</p>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg text-center transition-colors">
+                    <div class="w-16 h-16 bg-superprint-red rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-medal text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-4">Calidad Garantizada</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Utilizamos tecnología de punta y materiales de primera calidad para garantizar resultados excepcionales.</p>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-700 p-8 rounded-xl shadow-lg text-center transition-colors">
+                    <div class="w-16 h-16 bg-superprint-black dark:bg-gray-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-4">Atención Personalizada</h3>
+                    <p class="text-gray-600 dark:text-gray-400">Cada cliente es único. Ofrecemos asesoría personalizada para encontrar la mejor solución para tu negocio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="py-16 bg-white dark:bg-gray-900 transition-colors">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-superprint-blue dark:text-blue-400 mb-4">Nuestros Servicios</h2>
+                <div class="w-24 h-1 bg-superprint-red mx-auto mb-6"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/400/300?random=1" alt="Impresión digital" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-3">Impresión Digital</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Alta calidad en impresión digital para volantes, folletos y material promocional.</p>
+                        <span class="inline-block bg-superprint-blue text-white text-sm font-semibold py-1 px-3 rounded-full">Rápido y económico</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/400/300?random=2" alt="Gran Formato" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-3">Gran Formato</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Vallas, pendones y avisos para máxima visibilidad en espacios públicos.</p>
+                        <span class="inline-block bg-superprint-red text-white text-sm font-semibold py-1 px-3 rounded-full">Alto impacto</span>
+                    </div>
+                </div>
+                
+                <div class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-all">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://picsum.photos/400/300?random=3" alt="Tarjetas" class="w-full h-full object-cover transition duration-500 hover:scale-110">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading font-bold text-xl text-superprint-blue dark:text-blue-300 mb-3">Material Corporativo</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">Tarjetas de presentación y hojas membretadas profesionales.</p>
+                        <span class="inline-block bg-superprint-black text-white text-sm font-semibold py-1 px-3 rounded-full">Profesional</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="py-16 bg-superprint-gray dark:bg-gray-800 transition-colors">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-superprint-blue dark:text-blue-400 mb-4">Productos Destacados</h2>
+                <div class="w-24 h-1 bg-superprint-red mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden rounded-lg shadow-md h-48">
+                    <img src="https://picsum.photos/300/300?random=10" alt="Pendones" class="w-full h-full object-cover transition duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold">Pendones</span>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md h-48">
+                    <img src="https://picsum.photos/300/300?random=11" alt="Tarjetas" class="w-full h-full object-cover transition duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold">Tarjetas UV</span>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md h-48">
+                    <img src="https://picsum.photos/300/300?random=12" alt="Vinilos" class="w-full h-full object-cover transition duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold">Vinilos</span>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-lg shadow-md h-48">
+                    <img src="https://picsum.photos/300/300?random=13" alt="Volantes" class="w-full h-full object-cover transition duration-300 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
+                        <span class="text-white font-bold">Volantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="py-16 bg-superprint-blue dark:bg-black text-white transition-colors">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="font-heading font-bold text-3xl mb-12">Lo que dicen nuestros clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg italic backdrop-blur-sm">
+                    <p class="mb-4">"Excelente calidad en los pendones que pedimos para nuestro evento. La entrega fue puntual y el color perfecto."</p>
+                    <span class="font-bold not-italic">- Carlos Rodriguez</span>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg italic backdrop-blur-sm">
+                    <p class="mb-4">"Las mejores tarjetas de presentación en Bogotá. Muy profesionales y el diseño quedó justo como quería."</p>
+                    <span class="font-bold not-italic">- Ana María Silva</span>
+                </div>
+                <div class="bg-white bg-opacity-10 p-6 rounded-lg italic backdrop-blur-sm">
+                    <p class="mb-4">"Servicio rápido y atención muy amable. Los recomiendo para cualquier trabajo de publicidad."</p>
+                    <span class="font-bold not-italic">- Juan Pérez</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-white dark:bg-gray-900 transition-colors">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="font-heading font-bold text-3xl text-superprint-blue dark:text-blue-400 text-center mb-8">Preguntas Frecuentes</h2>
+            <div class="space-y-4">
+                <details class="bg-superprint-gray dark:bg-gray-800 p-4 rounded-lg shadow cursor-pointer transition-colors group">
+                    <summary class="font-bold text-superprint-blue dark:text-blue-300 list-none flex justify-between items-center">
+                        ¿Hacen envíos a domicilio?
+                        <i class="fas fa-chevron-down text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600 dark:text-gray-400">Sí, realizamos envíos a toda Bogotá y municipios aledaños con un costo adicional dependiendo de la ubicación.</p>
+                </details>
+                <details class="bg-superprint-gray dark:bg-gray-800 p-4 rounded-lg shadow cursor-pointer transition-colors group">
+                    <summary class="font-bold text-superprint-blue dark:text-blue-300 list-none flex justify-between items-center">
+                        ¿En qué formato debo enviar mis diseños?
+                        <i class="fas fa-chevron-down text-sm transition-transform group-open:rotate-180"></i>
+                    </summary>
+                    <p class="mt-2 text-gray-600 dark:text-gray-400">Preferiblemente en PDF, AI (Illustrator) o JPG de alta resolución (300 dpi).</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ubicación -->
+    <section id="ubicacion" class="py-16 bg-superprint-gray dark:bg-gray-800 transition-colors">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="font-heading font-bold text-3xl md:text-4xl text-superprint-blue dark:text-blue-400 mb-4">Ubicación y Horarios</h2>
+            <div class="w-24 h-1 bg-superprint-red mx-auto mb-8"></div>
+            <div class="bg-white dark:bg-gray-700 rounded-xl shadow-lg p-8 max-w-2xl mx-auto transition-colors">
+                <p class="text-lg font-semibold dark:text-white">Kr 24 #17-70 sur</p>
+                <p class="text-gray-600 dark:text-gray-300">Barrio Antonio Nariño, Bogotá</p>
+                <p class="text-gray-600 dark:text-gray-300 mt-4">Martes a Domingo: 8:00 a.m. - 6:00 p.m.</p>
+                <a href="https://www.google.com/maps/search/?api=1&query=Kr+24+%2317-70+sur+barrio+Antonio+Nariño+Bogotá" target="_blank" class="inline-block mt-6 bg-superprint-blue hover:bg-blue-900 text-white font-bold py-3 px-6 rounded-lg transition">
+                    <i class="fas fa-map-marker-alt mr-2"></i>Abrir en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-16 bg-white dark:bg-gray-900 transition-colors">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="font-heading font-bold text-3xl md:text-4xl text-superprint-blue dark:text-blue-400 mb-4">Contáctanos</h2>
+                <div class="w-24 h-1 bg-superprint-red mx-auto mb-6"></div>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-superprint-gray dark:bg-gray-800 rounded-xl shadow-lg p-8 transition-colors">
+                <form id="cotizacionForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" id="nombre" placeholder="Nombre completo *" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-lg focus:ring-2 ring-superprint-blue outline-none transition-all">
+                        <input type="tel" id="telefono" placeholder="Teléfono *" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-lg focus:ring-2 ring-superprint-blue outline-none transition-all">
+                    </div>
+                    <input type="email" id="email" placeholder="Correo electrónico *" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-lg focus:ring-2 ring-superprint-blue outline-none transition-all">
+                    <textarea id="mensaje" rows="4" placeholder="Descripción del proyecto *" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-lg focus:ring-2 ring-superprint-blue outline-none transition-all"></textarea>
+                    <div class="text-center">
+                        <button type="submit" class="bg-superprint-red hover:bg-red-700 text-white font-bold py-4 px-10 rounded-lg text-lg transition duration-300 transform hover:scale-105">
+                            <i class="fas fa-paper-plane mr-2"></i>Enviar cotización
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-superprint-black text-white py-12 transition-colors">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <img src="images/logo.png" alt="SuperPrint Logo" class="w-12 h-12 object-contain bg-white rounded-md p-1">
+                        <div>
+                            <h2 class="font-heading font-bold text-xl">SuperPrint<span class="text-superprint-red">Soluciones</span></h2>
+                            <p class="text-gray-400 text-xs">S.A.S</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300">Agencia de publicidad e impresión en Bogotá con calidad garantizada.</p>
+                </div>
+                <div>
+                    <h3 class="font-heading font-bold text-lg mb-4">Contacto</h3>
+                    <p class="text-gray-400">Kr 24 #17-70 sur, Bogotá</p>
+                    <p class="text-gray-400 text-sm">NIT: 900.123.456-7</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-blue-700 flex items-center justify-center rounded-full transition hover:scale-110"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/573173396321" class="w-10 h-10 bg-green-600 flex items-center justify-center rounded-full transition hover:scale-110"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-gray-500 text-sm">
+                &copy; 2023 SuperPrint Soluciones S.A.S.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/573173396321" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 bg-green-600 rounded-full flex items-center justify-center shadow-lg z-50 transition transform hover:scale-110">
+        <i class="fab fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+    <script>
+        // --- LOGIC FOR DARK MODE ---
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+
+        // Check for saved user preference or system preference
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            darkIcon.classList.remove('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            lightIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            // Toggle icons
+            darkIcon.classList.toggle('hidden');
+            lightIcon.classList.toggle('hidden');
+
+            // Toggle Dark Mode class
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('color-theme', 'light');
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('color-theme', 'dark');
+            }
+        });
+
+        // --- FORM LOGIC ---
+        document.getElementById('cotizacionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value;
+            const msg = `Hola, mi nombre es ${nombre}. Quisiera una cotización para: ${document.getElementById('mensaje').value}`;
+            window.open(`https://wa.me/573173396321?text=${encodeURIComponent(msg)}`, '_blank');
+        });
+    </script>
+</body>
+</html>
